@@ -5,7 +5,7 @@ We built a system that answers developers' questions about a software library by
 parts of its documentation and generating a grounded answer with a local transformer model.
 The documentation we use is the official [FastAPI](https://github.com/fastapi/fastapi) docs.
 
-> Demo video Link: https://drive.google.com/file/d/1NyEuiLXptHCdylD4jG1mKYSEMet9ojtb/view?usp=sharing 
+> Demo video Link: 
 
 ## 1. Problem
 
